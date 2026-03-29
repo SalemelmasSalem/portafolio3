@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bocadillos Toggle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h5> Portafolio </h5>
+    <img class="perfil" src="img2.gif">
+    <img src="logo.png" class="logo-principal" alt="logo undertale">
+
+     <nav>
+        <a href="https://x.com/MrWorkCatt">Contacto </a>|
+      </nav>
+  </header>
+
+  <hr>
+  <p> Diseñador grafico,
+   Ilustrador digital y freelancer, perteneciente al furry fandom,
+  diseñador de publicidad amateur, escritor y cantante por hobby. </p>
+<div class="gif stuff">
+    <img src="https://media1.tenor.com/m/hjhZcaNEaFIAAAAC/glorp-alien-cat.gif">
+</div>
+
+  <div class="botonera">
+    <button onclick="toggleBocadillo(1)">Arte SFW</button>
+    <button onclick="toggleBocadillo(2)">Arte NSFW</button>
+    <button onclick="toggleBocadillo(3)">Tabla de comisiones</button>
+  </div>
+
+  <div id="overlay1" class="overlay hidden">
+    <div class="bocadillo">
+      <img src="https://pbs.twimg.com/media/G-uQKsJaoAA8lKp?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/G8ztU8YagAA_pgo?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/G7oDRrUbMAAS20K?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/HDl2-VtbEAAfPQE?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/Gr_oTtHX0AI_P04?format=jpg&name=4096x4096">
+      <img src="https://pbs.twimg.com/media/GfoGEJVX0AEWMMe?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GzJT7E3bQAAqAJP?format=jpg&name=4096x4096">
+      <img src="https://pbs.twimg.com/media/G7hsYAybIAAos8-?format=jpg&name=medium">
+      <img src="https://pbs.twimg.com/media/G52jdw2W0AA3Zd0?format=jpg&name=4096x4096">
+      <img src="https://pbs.twimg.com/media/G3AQCa7aQAAcwhx?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GzujPuSWQAAkhtV?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GRTzlchboAADlCw?format=jpg&name=4096x4096">
+      <img src="https://pbs.twimg.com/media/GRSU8BlbEAEDzKz?format=jpg&name=large">
+    </div>
+  </div>
+
+  <div id="overlay2" class="overlay hidden">
+    <div class="bocadillo">
+      <img src="https://pbs.twimg.com/media/HENsgm0bIAAlmqK?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/HDl2-V-aUAA4-Uj?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/G9JGbOBagAAcZPt?format=jpg&name=4096x4096">
+      <img src="https://pbs.twimg.com/media/G5RBfOzbIAAeVzS?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GmK9lJGbsAAXFX7?format=jpg&name=4096x4096">
+      <img src="https://pbs.twimg.com/media/GpM4AMoa0AAPynf?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GpM4B8Ya4AIUwpq?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GpM4Dmda4AEajD1?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/G4IcdrdXQAAKpwa?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GywES67acAAZ0o6?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GxKilmWbcAAUvJe?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GwkKs5XbgAAuqwP?format=jpg&name=large">
+      <img src="https://pbs.twimg.com/media/GtbTlJlaUAAq7Yg?format=jpg&name=4096x4096">
+      <img src="https://pbs.twimg.com/media/Gs9BR0SawAEEr6O?format=jpg&name=4096x4096">
+      <img src="https://pbs.twimg.com/media/Gsfvbyjb0AUNg4s?format=jpg&name=4096x4096">
+    
+    </div>
+  </div>
+
+  <div id="overlay3" class="overlay hidden">
+  <div class="bocadillo bocadillo-centrado">
+    <img src="https://pbs.twimg.com/media/G94MhCobEAAiWh1?format=jpg&name=large">
+  </div>
+
+  </div>
+<footer>
+  <H5> 2026 </H5>
+  <p> Derechos reservados a Danira Flores </p>
+</footer>
+  <script>
+    let overlayActivo = null;
+
+    function toggleBocadillo(num) {
+      const overlay = document.getElementById("overlay" + num);
+
+      if (overlayActivo && overlayActivo !== overlay) {
+        overlayActivo.classList.add("hidden");
+      }
+
+      if (overlay.classList.contains("hidden")) {
+        overlay.classList.remove("hidden");
+        overlayActivo = overlay;
+      } else {
+        overlay.classList.add("hidden");
+        overlayActivo = null;
+      }
+    }
+  </script>
+</body>
+</html>

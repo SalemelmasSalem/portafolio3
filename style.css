@@ -1,0 +1,256 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #adff14, #2a5e08);
+  background-attachment: fixed;
+  background-size: cover;
+  min-height: 100vh;
+  position: relative;
+}
+.gif.stuff {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4000;
+  pointer-events: none;
+}
+
+.gif.stuff img {
+  width: 150px;
+  height: auto;
+}
+/*aqui no entendi pero segun mi amigo sirve para crear como una capa por encima que me deje usar opacidad*/
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://i.pinimg.com/736x/ac/7d/d5/ac7dd5ea0b7c7e45af1f49e64cf94c90.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.15;
+  z-index: -1;
+}
+
+/*profe puse el link del banner acá pq no me dejaba ponerlo chido en el html sorry*/
+header {
+  background-image: url('https://i.pinimg.com/1200x/b1/ec/03/b1ec031b20077d28e903bd96ce576014.jpg');
+  background-size: 99.90% auto;
+  background-position: center; 
+  background-repeat: no-repeat;
+  height: 300px; 
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  gap: 20px;
+  position: relative;
+}
+
+h5 {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-family: cinzel;
+  font-size: 30px;
+  color: #FFFFFF;
+  text-shadow: 0 0 10px white, 0 0 20px white;
+  text-transform: uppercase;
+  background-color: #1e4504;
+  padding: 10px 25px;
+  border-radius: 12px;
+  z-index: 10;
+}
+
+p {
+  position: absolute;
+  top: 320px;
+  left: 20px;
+  width: 260px;
+  padding: 15px;
+  background-color: #1e4504;
+  color: white;
+  border: 2px solid #adff14;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+  z-index: 1000; 
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.perfil {
+  width: 300px;
+}
+
+header img:not(.perfil) {
+  height: 100px;
+}
+
+header img.logo-principal {
+  height: 230px;
+  margin-top: 50px;
+  width: auto; 
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}
+
+.botonera {
+  position: absolute;
+  top: 470px; 
+  left: 20px;
+  display: flex;
+  flex-direction: column; 
+  gap: 10px; 
+  z-index: 9999; 
+}
+
+.botonera button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #1e4504;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.8);
+  font-weight: bold;
+  color: greenyellow;
+  transition: all 0.2s ease;
+}
+
+.botonera button:hover {
+  background-color: #57b31b;
+  color: white;
+  transform: translateX(5px);
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9000;
+}
+
+.bocadillo {
+  width: 70vw;
+  height: 80vh;
+  background: greenyellow;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  padding: 30px;
+  box-sizing: border-box;
+  position: relative;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.8);
+  animation: aparecer 0.3s ease-out;
+  gap: 25px;
+}
+
+header nav {
+  position: absolute;
+  bottom: 20px;
+  right: 180px;
+}
+
+header nav a {
+  padding: 10px 20px;
+  background-color: #1e4504;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  color: greenyellow;
+  text-decoration: none;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.8);
+  font-weight: bold;
+  color: greenyellow;
+  transition: all 0.2s ease;
+}
+
+header nav a:hover {
+  background-color: #57b31b;
+  color: white;
+  box-shadow: 0px 0px 15px #adff14;
+}
+
+footer {
+  position: center;
+  background-color: #1e4504;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-top: 3px solid #adff14;
+  margin-top: 310px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+footer h5 {
+  position: static;
+  transform: none;
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+  color: #adff14;
+  text-shadow: none;
+}
+
+footer p {
+  position: static;
+  width: auto;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  font-size: 12px;
+  margin: 0;
+  color: #ffffff;
+}
+
+.bocadillo-centrado {
+  justify-content: center;
+}
+
+/*en esta parte tuve que buscar un vide de youtube profe, pq no sabia que hacer*/
+.bocadillo::-webkit-scrollbar {
+  height: 10px;
+}
+
+.bocadillo::-webkit-scrollbar-thumb {
+  background: #1e4504;
+  border-radius: 10px;
+}
+
+@keyframes aparecer {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.bocadillo img {
+  max-width: 110%;
+  max-height: 110%;
+  flex-shrink: 0;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.hidden {
+  display: none !important;
+}
